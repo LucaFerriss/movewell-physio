@@ -1,0 +1,149 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+  background-color: #f8fafc;
+}
+
+.navbar {
+  background-color: #0f766e;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+.hero {
+  min-height: 450px;
+  padding: 90px 8%;
+  background: linear-gradient(135deg, #d1fae5, #e0f2fe);
+  display: flex;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 46px;
+  max-width: 750px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 650px;
+  line-height: 1.6;
+}
+
+.button,
+button {
+  background-color: #0f766e;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.section {
+  padding: 70px 8%;
+  background-color: white;
+}
+
+.section h2 {
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+
+.light {
+  background-color: #f1f5f9;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: #f8fafc;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+}
+
+.card h3 {
+  color: #0f766e;
+}
+
+.price-list {
+  font-size: 20px;
+  line-height: 2;
+}
+
+.form {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form input,
+.form select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.confirmation {
+  background-color: #d1fae5;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+}
+
+.confirmation h3 {
+  color: #0f766e;
+  font-size: 26px;
+}
+
+footer {
+  background-color: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+}
